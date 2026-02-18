@@ -1,0 +1,63 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0px;
+}
+
+main{
+    max-width: 1000px;
+    width: 80%;
+    margin: auto;
+    background-color: bisque;
+    padding: 10px;
+}
+
+nav ul{
+    display: grid;
+    grid-template-columns: 100px 100px;
+    list-style-type: none;
+    gap: 3px;
+    padding: 0px;
+}
+
+nav ul li{
+    background-color: blueviolet;
+    text-align: center;
+    padding: 5px 10px;
+}
+
+nav ul a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+nav ul li:hover{
+    background-color: indigo;
+}
+
+nav{
+    background-color: black;
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 20px;
+}
+
+/* position */
+
+#elso{
+    border: 1px solid brown;
+    padding: 10px;
+    position: relative; /* amihez képest akarom absolutal az elemet, arra kell ráírni a position:realtivet */
+}
+
+#elso span{
+    color: red;
+    font-weight: bold;
+    position: absolute;
+    font-size: 20px;
+    right: 10px;
+    bottom: 10px;
+}
